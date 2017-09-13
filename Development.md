@@ -1,5 +1,3 @@
-## <a href="development"></a>Development
-
 ### Setup database
 
 For development, you can create a Postgres database locally with `psql`:
