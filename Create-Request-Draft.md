@@ -33,6 +33,10 @@ Sample query:
 ### Response
 
 ```
+Status: 201 Created
+Location: /api/requests/drafts
+```
+```
 {
     "draft": {
         "id": 2408,
