@@ -1,4 +1,4 @@
-This API creates new draft in Podium Gateway. 
+Get authentication token from Podium UAA. 
 
 ```
 /oauth/token
