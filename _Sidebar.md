@@ -1,5 +1,5 @@
-Home
-Getting Started
-Development
-Testing
-API
+* Home
+* Getting Started
+* Development
+* Testing
+* API
