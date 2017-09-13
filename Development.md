@@ -82,30 +82,6 @@ To ensure everything worked, run:
 
 Then navigate to [http://localhost:8080](http://localhost:8080) in your browser.
 
-### <a href="testing"></a> Testing
-
-To launch a service's tests, run in its folder:
-
-    mvn clean test
-
-#### <a href="testing-client"></a>Client tests
-
-Unit tests are run by [Karma][] and written with [Jasmine][]. They're located in `src/test/javascript/` 
-in each of the service folders and can be run with:
-
-    yarn test
-
-For UI end-to-end tests see the READMEs of the individual components
-
-#### <a href="testing-performance"></a>Performance tests
-
-Performance tests are run by [Gatling][] and written in Scala. They're located in `src/test/gatling` 
-in each of the service folders and can be run with:
-
-    mvn gatling:execute
-
-For more information, refer to the [Running tests page][].
-
 ### <a href="docker"></a>Using Docker to simplify development/deployment (optional)
 
 You can use Docker to improve your Podium development experience. A number of docker-compose configuration are available 
