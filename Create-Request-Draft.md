@@ -34,7 +34,7 @@ Sample query:
 
 ```
 Status: 201 Created
-Location: /api/requests/drafts
+Location: /api/requests/edit/[request-uuid]
 ```
 ```
 {
